@@ -1,0 +1,26 @@
+body {
+    transition: 0.4s;
+}
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(to right, #ff512f, #dd2476);
+}
+
+.product-card {
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .card {
+    background-color: #1e1e1e;
+    color: white;
+}
