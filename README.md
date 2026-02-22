@@ -5,18 +5,27 @@ Bulbul Ahirwar
 📌 Task 1 - Portfolio Website
 HTML & CSS
 Responsive Layout
+
+
 📌 Task 2 - Responsive Web Page
 Media Queries Used
 Mobile Friendly
+
 📌 Task 3 - React Application
 Component Based Structure
+
+
 📌 Task 4 - REST API Backend
 Node.js
 Express.js
 GET & POST API
+
+
 📌 Task 5 - Frontend & Backend Integration
 Fetch API Used
 Postman Tested
+
+
 📌 Task 6 - Full Stack CRUD Application
 Features:
 Add User
@@ -31,6 +40,7 @@ React
 Node.js
 Express.js
 REST API
+
 ▶ How to Run Backend
 Open backend folder
 Run: npm install node server.js
